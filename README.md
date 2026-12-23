@@ -31,6 +31,14 @@ All scores are ROC-AUC. Seed 42 is used everywhere.
 
 ---
 
+## 📓 Kaggle Notebook
+ 
+The full analysis is also available as a single, runnable notebook on Kaggle, with the data already attached:
+ 
+[![Open in Kaggle](https://kaggle.com/static/images/open-in-kaggle.svg)](https://www.kaggle.com/code/hexsyro/kaggle-dress-rehearsal)
+ 
+It combines notebooks `01 to 05` in order. The reusable code lives in this repository's `src/` folder.
+
 ## 📁 Repository Structure
 
 ```
